@@ -1,0 +1,2749 @@
+{
+  "cases": [
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40011,
+        40012
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_00",
+      "localized_region": 1,
+      "mechanism": "rng_divergence",
+      "n_regions": 3,
+      "planted_region": 1,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40011,
+            40012
+          ],
+          "max_violation_score": 7.074867273922909,
+          "name": "region_1",
+          "region": 1,
+          "score": 227.0748672739229,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40011,
+            40012
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40011,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40034,
+        40035
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_01",
+      "localized_region": 0,
+      "mechanism": "rng_divergence",
+      "n_regions": 4,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40034,
+            40035
+          ],
+          "max_violation_score": 9.097406341525662,
+          "name": "region_0",
+          "region": 0,
+          "score": 229.09740634152567,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40034,
+            40035
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40034,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40057,
+        40058
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_02",
+      "localized_region": 2,
+      "mechanism": "rng_divergence",
+      "n_regions": 5,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40057,
+            40058
+          ],
+          "max_violation_score": 12.819206436961549,
+          "name": "region_2",
+          "region": 2,
+          "score": 232.81920643696154,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40057,
+            40058
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40057,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40080,
+        40081
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_03",
+      "localized_region": 2,
+      "mechanism": "rng_divergence",
+      "n_regions": 6,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40080,
+            40081
+          ],
+          "max_violation_score": 11.674990209200427,
+          "name": "region_2",
+          "region": 2,
+          "score": 231.67499020920042,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40080,
+            40081
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40080,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40103,
+        40104
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_04",
+      "localized_region": 2,
+      "mechanism": "rng_divergence",
+      "n_regions": 3,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40103,
+            40104
+          ],
+          "max_violation_score": 8.448801724528469,
+          "name": "region_2",
+          "region": 2,
+          "score": 228.44880172452847,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40103,
+            40104
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40103,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40126,
+        40127
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_05",
+      "localized_region": 0,
+      "mechanism": "rng_divergence",
+      "n_regions": 4,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40126,
+            40127
+          ],
+          "max_violation_score": 11.281173983492417,
+          "name": "region_0",
+          "region": 0,
+          "score": 231.2811739834924,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40126,
+            40127
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40126,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40149,
+        40150
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_06",
+      "localized_region": 0,
+      "mechanism": "rng_divergence",
+      "n_regions": 5,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40149,
+            40150
+          ],
+          "max_violation_score": 10.502539963343459,
+          "name": "region_0",
+          "region": 0,
+          "score": 230.50253996334345,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40149,
+            40150
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40149,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40172,
+        40173
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_07",
+      "localized_region": 2,
+      "mechanism": "rng_divergence",
+      "n_regions": 6,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40172,
+            40173
+          ],
+          "max_violation_score": 13.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 233.0,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40172,
+            40173
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40172,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40195,
+        40196
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_08",
+      "localized_region": 2,
+      "mechanism": "rng_divergence",
+      "n_regions": 3,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40195,
+            40196
+          ],
+          "max_violation_score": 7.327070405277614,
+          "name": "region_2",
+          "region": 2,
+          "score": 227.32707040527762,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40195,
+            40196
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40195,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "baseline_failed_seeds": [
+        40218,
+        40219
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_rng_divergence_09",
+      "localized_region": 3,
+      "mechanism": "rng_divergence",
+      "n_regions": 4,
+      "planted_region": 3,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40218,
+            40219
+          ],
+          "max_violation_score": 10.52415711728055,
+          "name": "region_3",
+          "region": 3,
+          "score": 230.52415711728054,
+          "solo_channels": [
+            "gradient",
+            "rng_state"
+          ],
+          "solo_failed_seeds": [
+            40218,
+            40219
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40218,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40241,
+        40242
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_10",
+      "localized_region": 0,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 5,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40241,
+            40242
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40241,
+            40242
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40241,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40264,
+        40265
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_11",
+      "localized_region": 5,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 6,
+      "planted_region": 5,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40264,
+            40265
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40264,
+            40265
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40264,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40287,
+        40288
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_12",
+      "localized_region": 2,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 3,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40287,
+            40288
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40287,
+            40288
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40287,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40310,
+        40311
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_13",
+      "localized_region": 0,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 4,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40310,
+            40311
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40310,
+            40311
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40310,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40333,
+        40334
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_14",
+      "localized_region": 2,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 5,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40333,
+            40334
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40333,
+            40334
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40333,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40356,
+        40357
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_15",
+      "localized_region": 5,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 6,
+      "planted_region": 5,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40356,
+            40357
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40356,
+            40357
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40356,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40379,
+        40380
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_16",
+      "localized_region": 1,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 3,
+      "planted_region": 1,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40379,
+            40380
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40379,
+            40380
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40379,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40402,
+        40403
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_17",
+      "localized_region": 2,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 4,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40402,
+            40403
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40402,
+            40403
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40402,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40425,
+        40426
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_18",
+      "localized_region": 0,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 5,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40425,
+            40426
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40425,
+            40426
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40425,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "buffer"
+      ],
+      "baseline_failed_seeds": [
+        40448,
+        40449
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_repeated_buffer_updates_19",
+      "localized_region": 1,
+      "mechanism": "repeated_buffer_updates",
+      "n_regions": 6,
+      "planted_region": 1,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40448,
+            40449
+          ],
+          "max_violation_score": 3.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 223.0,
+          "solo_channels": [
+            "buffer"
+          ],
+          "solo_failed_seeds": [
+            40448,
+            40449
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40448,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40471,
+        40472
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_20",
+      "localized_region": 0,
+      "mechanism": "mutable_counters",
+      "n_regions": 3,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40471,
+            40472
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40471,
+            40472
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40471,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40494,
+        40495
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_21",
+      "localized_region": 0,
+      "mechanism": "mutable_counters",
+      "n_regions": 4,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40494,
+            40495
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40494,
+            40495
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40494,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40517,
+        40518
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_22",
+      "localized_region": 0,
+      "mechanism": "mutable_counters",
+      "n_regions": 5,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40517,
+            40518
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40517,
+            40518
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40517,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40540,
+        40541
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_23",
+      "localized_region": 3,
+      "mechanism": "mutable_counters",
+      "n_regions": 6,
+      "planted_region": 3,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40540,
+            40541
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40540,
+            40541
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40540,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40563,
+        40564
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_24",
+      "localized_region": 1,
+      "mechanism": "mutable_counters",
+      "n_regions": 3,
+      "planted_region": 1,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40563,
+            40564
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40563,
+            40564
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40563,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40586,
+        40587
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_25",
+      "localized_region": 0,
+      "mechanism": "mutable_counters",
+      "n_regions": 4,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40586,
+            40587
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40586,
+            40587
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40586,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40609,
+        40610
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_26",
+      "localized_region": 4,
+      "mechanism": "mutable_counters",
+      "n_regions": 5,
+      "planted_region": 4,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40609,
+            40610
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40609,
+            40610
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40609,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40632,
+        40633
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_27",
+      "localized_region": 1,
+      "mechanism": "mutable_counters",
+      "n_regions": 6,
+      "planted_region": 1,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40632,
+            40633
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40632,
+            40633
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40632,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40655,
+        40656
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_28",
+      "localized_region": 1,
+      "mechanism": "mutable_counters",
+      "n_regions": 3,
+      "planted_region": 1,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40655,
+            40656
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40655,
+            40656
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40655,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "module_state"
+      ],
+      "baseline_failed_seeds": [
+        40678,
+        40679
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_mutable_counters_29",
+      "localized_region": 0,
+      "mechanism": "mutable_counters",
+      "n_regions": 4,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40678,
+            40679
+          ],
+          "max_violation_score": 2.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 222.0,
+          "solo_channels": [
+            "module_state"
+          ],
+          "solo_failed_seeds": [
+            40678,
+            40679
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40678,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40701,
+        40702
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_30",
+      "localized_region": 2,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 5,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40701,
+            40702
+          ],
+          "max_violation_score": 1.4640818784974803,
+          "name": "region_2",
+          "region": 2,
+          "score": 221.46408187849747,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40701,
+            40702
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40701,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40724,
+        40725
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_31",
+      "localized_region": 0,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 6,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40724,
+            40725
+          ],
+          "max_violation_score": 1.4287834482745092,
+          "name": "region_0",
+          "region": 0,
+          "score": 221.42878344827452,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40724,
+            40725
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40724,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40747,
+        40748
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_32",
+      "localized_region": 1,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 3,
+      "planted_region": 1,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40747,
+            40748
+          ],
+          "max_violation_score": 1.3788203878552983,
+          "name": "region_1",
+          "region": 1,
+          "score": 221.37882038785528,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40747,
+            40748
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40747,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40770,
+        40771
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_33",
+      "localized_region": 0,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 4,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40770,
+            40771
+          ],
+          "max_violation_score": 1.4312960786774287,
+          "name": "region_0",
+          "region": 0,
+          "score": 221.43129607867743,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40770,
+            40771
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40770,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40793,
+        40794
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_34",
+      "localized_region": 0,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 5,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40793,
+            40794
+          ],
+          "max_violation_score": 1.664257145155049,
+          "name": "region_0",
+          "region": 0,
+          "score": 221.66425714515506,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40793,
+            40794
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40793,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40816,
+        40817
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_35",
+      "localized_region": 3,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 6,
+      "planted_region": 3,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40816,
+            40817
+          ],
+          "max_violation_score": 1.6603750236174628,
+          "name": "region_3",
+          "region": 3,
+          "score": 221.66037502361746,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40816,
+            40817
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40816,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40839,
+        40840
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_36",
+      "localized_region": 2,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 3,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40839,
+            40840
+          ],
+          "max_violation_score": 1.6587848161858378,
+          "name": "region_2",
+          "region": 2,
+          "score": 221.65878481618583,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40839,
+            40840
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40839,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40862,
+        40863
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_37",
+      "localized_region": 0,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 4,
+      "planted_region": 0,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40862,
+            40863
+          ],
+          "max_violation_score": 1.2824991333014584,
+          "name": "region_0",
+          "region": 0,
+          "score": 221.28249913330146,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40862,
+            40863
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40862,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40885,
+        40886
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_38",
+      "localized_region": 2,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 5,
+      "planted_region": 2,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40885,
+            40886
+          ],
+          "max_violation_score": 1.5482954156922082,
+          "name": "region_2",
+          "region": 2,
+          "score": 221.5482954156922,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40885,
+            40886
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_1",
+          "region": 1,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40885,
+      "top1_correct": true
+    },
+    {
+      "baseline_channels": [
+        "gradient"
+      ],
+      "baseline_failed_seeds": [
+        40908,
+        40909
+      ],
+      "baseline_safe": false,
+      "case_id": "s4_graph_value_changing_recomputation_39",
+      "localized_region": 1,
+      "mechanism": "value_changing_recomputation",
+      "n_regions": 6,
+      "planted_region": 1,
+      "region_scores": [
+        {
+          "leave_one_out_safe_seeds": [
+            40908,
+            40909
+          ],
+          "max_violation_score": 1.5157277748587878,
+          "name": "region_1",
+          "region": 1,
+          "score": 221.5157277748588,
+          "solo_channels": [
+            "gradient"
+          ],
+          "solo_failed_seeds": [
+            40908,
+            40909
+          ]
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_0",
+          "region": 0,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_2",
+          "region": 2,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_3",
+          "region": 3,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_4",
+          "region": 4,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        },
+        {
+          "leave_one_out_safe_seeds": [],
+          "max_violation_score": 0.0,
+          "name": "region_5",
+          "region": 5,
+          "score": 0.0,
+          "solo_channels": [],
+          "solo_failed_seeds": []
+        }
+      ],
+      "seed": 40908,
+      "top1_correct": true
+    }
+  ],
+  "criteria_source": "GATE.md S4",
+  "localization": {
+    "baseline_unsafe": 40,
+    "per_mechanism": {
+      "mutable_counters": {
+        "top1_correct": 10,
+        "total": 10
+      },
+      "repeated_buffer_updates": {
+        "top1_correct": 10,
+        "total": 10
+      },
+      "rng_divergence": {
+        "top1_correct": 10,
+        "total": 10
+      },
+      "value_changing_recomputation": {
+        "top1_correct": 10,
+        "total": 10
+      }
+    },
+    "top1_correct": 40,
+    "total": 40
+  },
+  "total": 40
+}

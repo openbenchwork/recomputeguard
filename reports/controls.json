@@ -1,0 +1,2722 @@
+{
+  "cases": [
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2003,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2020,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2037,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2054,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2071,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2088,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2105,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2122,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2139,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 2156,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4003,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4020,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4037,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4054,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4071,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4088,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4105,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4122,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4139,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_dropout_rng_preserved_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "dropout_rng_preserved",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 4156,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6003,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6020,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6037,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6054,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6071,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6088,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6105,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6122,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6139,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_buffer_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_buffer",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 6156,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8003,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8020,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8037,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8054,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8071,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8088,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8105,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8122,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8139,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_batchnorm_eval_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "batchnorm_eval",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 8156,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10003,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10020,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10037,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10054,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10071,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10088,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10105,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10122,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10139,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_readonly_python_state_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "readonly_python_state",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 10156,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12003,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12020,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12037,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12054,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12071,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12088,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12105,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12122,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12139,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_buffer_graph_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 12156,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14003,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14020,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14037,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14054,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14071,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14088,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14105,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14122,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14139,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_dropout_graph_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_dropout_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 14156,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16003,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16020,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16037,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16054,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16071,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          false,
+          true,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16088,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16105,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16122,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          false,
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16139,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s3_elementwise_bn_eval_buffer_graph_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "detected": false,
+      "error": null,
+      "false_positive": false,
+      "family": "elementwise_bn_eval_buffer_graph",
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": true,
+      "seed": 16156,
+      "shape_equal": true,
+      "violation_channels": [],
+      "violation_score": 0.0
+    }
+  ],
+  "criteria_source": "GATE.md S3",
+  "false_positives": 0,
+  "family_false_positives": {},
+  "family_totals": {
+    "batchnorm_eval": 10,
+    "dropout_rng_preserved": 10,
+    "elementwise": 10,
+    "elementwise_bn_eval_buffer_graph": 10,
+    "elementwise_buffer_graph": 10,
+    "elementwise_dropout_graph": 10,
+    "readonly_buffer": 10,
+    "readonly_python_state": 10
+  },
+  "tolerance": {
+    "atol": 1e-09,
+    "rtol": 1e-07
+  },
+  "total": 80
+}

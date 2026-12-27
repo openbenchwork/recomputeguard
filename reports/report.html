@@ -1,0 +1,375 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RecomputeGuard report</title>
+<style>
+body { font-family: system-ui, -apple-system, sans-serif; margin: 2rem; color: #1f2933; }
+h1, h2 { line-height: 1.2; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid #cbd5e1; padding: 0.45rem 0.55rem; text-align: left; vertical-align: top; }
+th { background: #f1f5f9; }
+pre { white-space: pre-wrap; font-size: 0.78rem; margin: 0; }
+.badge { padding: 0.1rem 0.45rem; border-radius: 999px; font-size: 0.78rem; font-weight: 600; }
+.badge.pass { background: #dcfce7; color: #166534; }
+.badge.fail { background: #fee2e2; color: #991b1b; }
+.note { background: #f8fafc; border-left: 4px solid #64748b; padding: 0.75rem 1rem; }
+</style>
+</head>
+<body>
+<h1>RecomputeGuard — activation checkpointing parity report</h1>
+<p class="note">Status: <strong>PASS</strong>. Generated offline from checked-in JSON evidence.
+Comparisons are CPU-only, parameter-free blocks, float64 with atol=1e-9 and rtol=1e-7;
+no downloaded model weights, GPU or external services are used.</p>
+<h2>Gate summary</h2>
+<pre>{
+  &quot;all_success_passed&quot;: true,
+  &quot;gate_passed&quot;: true,
+  &quot;kill_triggered&quot;: false
+}</pre>
+<h2>Success criteria</h2>
+<table>
+<thead><tr><th>ID</th><th>Description</th><th>Threshold</th><th>Observed</th><th>Result</th></tr></thead>
+<tbody><tr><td>S1</td><td>Reproduce PyTorch #96136 (tracked-batch increment 2 vs 1) and #199251 (&gt;=35% mask mismatch for seeds 0/1/2, &lt;=0.01% reference) on pinned affected CPU environments.</td><td>#96136 tracked-batch increment checkpointed==2 vs ordinary==1 on pinned affected CPU environments (torch 2.14.0+cpu and 2.3.1+cpu); #199251 &gt;=35% mask mismatch for each seed 0/1/2 under compile(backend=&#x27;eager&#x27;) and &lt;=0.01% reference mismatch for eager/aot_eager on torch 2.14.0+cpu</td><td>{&#x27;errors&#x27;: [], &#x27;issue_199251&#x27;: {&#x27;compile_eager_threshold&#x27;: 0.35, &#x27;max_reference_mismatch&#x27;: 0.0, &#x27;min_compile_eager_mismatch&#x27;: 0.41790771484375, &#x27;per_seed&#x27;: {&#x27;0&#x27;: {&#x27;aot_eager&#x27;: 0.0, &#x27;compile_eager&#x27;: 0.41802978515625, &#x27;eager&#x27;: 0.0, &#x27;passed&#x27;: True}, &#x27;1&#x27;: {&#x27;aot_eager&#x27;: 0.0, &#x27;compile_eager&#x27;: 0.42950439453125, &#x27;eager&#x27;: 0.0, &#x27;passed&#x27;: True}, &#x27;2&#x27;: {&#x27;aot_eager&#x27;: 0.0, &#x27;compile_eager&#x27;: 0.41790771484375, &#x27;eager&#x27;: 0.0, &#x27;passed&#x27;: True}}, &#x27;reference_threshold&#x27;: 0.0001, &#x27;torch_version&#x27;: &#x27;2.14.0+cpu&#x27;}, &#x27;issue_96136&#x27;: {&#x27;primary&#x27;: {&#x27;expected_version&#x27;: &#x27;2.14.0+cpu&#x27;, &#x27;reproduced&#x27;: True, &#x27;torch_version&#x27;: &#x27;2.14.0+cpu&#x27;, &#x27;tracked_batch_checkpointed_non_reentrant&#x27;: 2, &#x27;tracked_batch_checkpointed_reentrant&#x27;: 2, &#x27;tracked_batch_ordinary&#x27;: 1}, &#x27;secondary&#x27;: {&#x27;expected_version&#x27;: &#x27;2.3.1+cpu&#x27;, &#x27;reproduced&#x27;: True, &#x27;torch_version&#x27;: &#x27;2.3.1+cpu&#x27;, &#x27;tracked_batch_checkpointed_non_reentrant&#x27;: 2, &#x27;tracked_batch_checkpointed_reentrant&#x27;: 2, &#x27;tracked_batch_ordinary&#x27;: 1}}, &#x27;pins&#x27;: {&#x27;primary_torch&#x27;: &#x27;2.14.0+cpu&#x27;, &#x27;secondary_96136_torch&#x27;: &#x27;2.3.1+cpu&#x27;}}</td><td><span class='badge pass'>pass</span></td></tr>
+<tr><td>S2</td><td>120 seeded unsafe cases across four mechanisms (RNG divergence, repeated buffer updates, mutable counters, value-changing recomputation); detect &gt;=114/120 and &gt;=27/30 per mechanism.</td><td>120 seeded unsafe cases across 4 mechanisms (30 each); detect &gt;=114/120 and &gt;=27/30 per mechanism</td><td>{&#x27;counts_ok&#x27;: True, &#x27;detected&#x27;: 120, &#x27;per_mechanism_detected&#x27;: {&#x27;mutable_counters&#x27;: 30, &#x27;repeated_buffer_updates&#x27;: 30, &#x27;rng_divergence&#x27;: 30, &#x27;value_changing_recomputation&#x27;: 30}, &#x27;per_mechanism_total&#x27;: {&#x27;mutable_counters&#x27;: 30, &#x27;repeated_buffer_updates&#x27;: 30, &#x27;rng_divergence&#x27;: 30, &#x27;value_changing_recomputation&#x27;: 30}, &#x27;reported_detected&#x27;: 120, &#x27;reported_per_mechanism_detected&#x27;: {&#x27;mutable_counters&#x27;: 30, &#x27;repeated_buffer_updates&#x27;: 30, &#x27;rng_divergence&#x27;: 30, &#x27;value_changing_recomputation&#x27;: 30}, &#x27;total&#x27;: 120, &#x27;unknown_mechanisms&#x27;: {}}</td><td><span class='badge pass'>pass</span></td></tr>
+<tr><td>S3</td><td>80 independently specified safe cases with &lt;=1 false positive (atol=1e-9, rtol=1e-7).</td><td>80 independently specified safe cases with &lt;=1 false positive (deterministic float64 comparison, atol=1e-9, rtol=1e-7)</td><td>{&#x27;false_positives&#x27;: 0, &#x27;reported_false_positives&#x27;: 0, &#x27;tolerance&#x27;: {&#x27;atol&#x27;: 1e-09, &#x27;rtol&#x27;: 1e-07}, &#x27;tolerance_matches_preregistered&#x27;: True, &#x27;total&#x27;: 80}</td><td><span class='badge pass'>pass</span></td></tr>
+<tr><td>S4</td><td>40 synthetic execution graphs with one planted unsafe region; localization.top1_correct &gt;=36.</td><td>40 synthetic execution graphs with one planted unsafe region; localization.top1_correct &gt;= 36</td><td>{&#x27;baseline_unsafe&#x27;: 40, &#x27;reported_top1_correct&#x27;: 40, &#x27;top1_correct&#x27;: 40, &#x27;total&#x27;: 40}</td><td><span class='badge pass'>pass</span></td></tr>
+<tr><td>S5</td><td>40 cases with known safe alternative; repairs.verified &gt;=36; every recommended alternative passes forward/gradient/buffer parity over 5 fresh seeds; repairs.invalid == 0.</td><td>40 cases with a known safe alternative; repairs.verified &gt;= 36; every recommended alternative passes forward/gradient/buffer parity over 5 fresh seeds; repairs.invalid == 0</td><td>{&#x27;fresh_seed_count_ok&#x27;: True, &#x27;invalid&#x27;: 0, &#x27;recommendations_passing_5_fresh_seeds&#x27;: 40, &#x27;recommended&#x27;: 40, &#x27;reported_invalid&#x27;: 0, &#x27;reported_verified&#x27;: 40, &#x27;total&#x27;: 40, &#x27;verified&#x27;: 40}</td><td><span class='badge pass'>pass</span></td></tr></tbody>
+</table>
+<h2>Kill criteria</h2>
+<table>
+<thead><tr><th>ID</th><th>Description</th><th>Observed</th><th>Status</th></tr></thead>
+<tbody><tr><td>K1</td><td>either published failure cannot reproduce</td><td>{&#x27;errors&#x27;: [], &#x27;issue_199251&#x27;: {&#x27;compile_eager_threshold&#x27;: 0.35, &#x27;max_reference_mismatch&#x27;: 0.0, &#x27;min_compile_eager_mismatch&#x27;: 0.41790771484375, &#x27;per_seed&#x27;: {&#x27;0&#x27;: {&#x27;aot_eager&#x27;: 0.0, &#x27;compile_eager&#x27;: 0.41802978515625, &#x27;eager&#x27;: 0.0, &#x27;passed&#x27;: True}, &#x27;1&#x27;: {&#x27;aot_eager&#x27;: 0.0, &#x27;compile_eager&#x27;: 0.42950439453125, &#x27;eager&#x27;: 0.0, &#x27;passed&#x27;: True}, &#x27;2&#x27;: {&#x27;aot_eager&#x27;: 0.0, &#x27;compile_eager&#x27;: 0.41790771484375, &#x27;eager&#x27;: 0.0, &#x27;passed&#x27;: True}}, &#x27;reference_threshold&#x27;: 0.0001, &#x27;torch_version&#x27;: &#x27;2.14.0+cpu&#x27;}, &#x27;issue_96136&#x27;: {&#x27;primary&#x27;: {&#x27;expected_version&#x27;: &#x27;2.14.0+cpu&#x27;, &#x27;reproduced&#x27;: True, &#x27;torch_version&#x27;: &#x27;2.14.0+cpu&#x27;, &#x27;tracked_batch_checkpointed_non_reentrant&#x27;: 2, &#x27;tracked_batch_checkpointed_reentrant&#x27;: 2, &#x27;tracked_batch_ordinary&#x27;: 1}, &#x27;secondary&#x27;: {&#x27;expected_version&#x27;: &#x27;2.3.1+cpu&#x27;, &#x27;reproduced&#x27;: True, &#x27;torch_version&#x27;: &#x27;2.3.1+cpu&#x27;, &#x27;tracked_batch_checkpointed_non_reentrant&#x27;: 2, &#x27;tracked_batch_checkpointed_reentrant&#x27;: 2, &#x27;tracked_batch_ordinary&#x27;: 1}}, &#x27;s1_passed&#x27;: True}</td><td><span class='badge pass'>clear</span></td></tr>
+<tr><td>K2</td><td>tool only detects shape or metadata changes</td><td>{&#x27;detected&#x27;: 120, &#x27;metadata_only_detections&#x27;: 0, &#x27;shape_and_metadata_identical_detections&#x27;: 120, &#x27;value_or_state_channel_detections&#x27;: 120}</td><td><span class='badge pass'>clear</span></td></tr>
+<tr><td>K3</td><td>any proposed repair silently changes the reference result</td><td>{&#x27;recommended_alternatives&#x27;: 40, &#x27;recommended_failing_reference_parity&#x27;: 0, &#x27;reference_probe_failed_channels&#x27;: [&#x27;output&#x27;, &#x27;gradient&#x27;, &#x27;rng_state&#x27;, &#x27;module_state&#x27;], &#x27;reference_probe_passed&#x27;: False, &#x27;reference_probe_rejected&#x27;: True}</td><td><span class='badge pass'>clear</span></td></tr></tbody>
+</table>
+<h2>Prior art and scope</h2>
+<p>Reproduces PyTorch #96136 (BatchNorm tracked-batch increment 2 vs 1 under
+checkpointing) and #199251 (dropout mask mismatch under
+<code>torch.compile(backend="eager")</code> on pinned CPU PyTorch 2.14.0).
+The tool measures forward outputs, input gradients, registered buffers, RNG
+state, mutable Python module state and input values; localizes a failing region
+by single-region and leave-one-out ablation; and verifies repairs over fresh
+seeds against an ordinary executable reference. It cannot certify CUDA kernels,
+distributed collectives or GPU-specific randomness.</p>
+<h2>Raw evidence excerpt</h2>
+<table>
+<thead><tr><th>Report</th><th>Content (truncated)</th></tr></thead>
+<tbody><tr><td>s1_reproduction.json</td><td><pre>{
+  &quot;criteria_source&quot;: &quot;GATE.md S1&quot;,
+  &quot;issue_199251&quot;: {
+    &quot;dropout_p&quot;: 0.3,
+    &quot;issue&quot;: &quot;pytorch/pytorch#199251&quot;,
+    &quot;min_compile_eager_mismatch&quot;: 0.41790771484375,
+    &quot;per_seed&quot;: {
+      &quot;0&quot;: {
+        &quot;aot_eager&quot;: 0.0,
+        &quot;compile_eager&quot;: 0.41802978515625,
+        &quot;eager&quot;: 0.0
+      },
+      &quot;1&quot;: {
+        &quot;aot_eager&quot;: 0.0,
+        &quot;compile_eager&quot;: 0.42950439453125,
+        &quot;eager&quot;: 0.0
+      },
+      &quot;2&quot;: {
+        &quot;aot_eager&quot;: 0.0,
+        &quot;compile_eager&quot;: 0.41790771484375,
+        &quot;eager&quot;: 0.0
+      }
+    },
+    &quot;python_version&quot;: &quot;3.12.13&quot;,
+    &quot;reference_max_mismatch&quot;: 0.0,
+    &quot;seeds&quot;: [
+      0,
+      1,
+      2
+    ],
+    &quot;shape&quot;: [
+      64,
+      256
+    ],
+    &quot;torch_version&quot;: &quot;2.14.0+cpu&quot;
+  },
+  &quot;issue_96136&quot;: {
+    &quot;expected_checkpointed_increment&quot;: 2,
+    &quot;expected_ordinary_increment&quot;: 1,
+    &quot;primary&quot;: {
+      &quot;checkpointed_non_reentrant&quot;: {
+        &quot;input_grad_abs_sum&quot;: 7.334781067786307e-15,
+        &quot;running_mean_abs_sum&quot;: 0.5822246016188012,
+        &quot;running_var_abs_sum&quot;: 7.153400405632943,
+        &quot;tracked_batch_increment&quot;: 2
+      },
+      &quot;checkpointed_reentrant&quot;: {
+        &quot;input_grad_abs_sum&quot;: 7.334781067786307e-15,
+        &quot;running_mean_abs_sum&quot;: 0.5822246016188012,
+        &quot;running_var_abs_sum&quot;: 7.153400405632943,
+        &quot;tracked_batch_increment&quot;: 2
+      },
+      &quot;issue&quot;: &quot;pytorch/pytorch#96136&quot;,
+      &quot;ordinary&quot;: {
+        &quot;input_grad_abs_sum&quot;: 7.334781067786307e-15,
+        &quot;running_mean_abs_sum&quot;: 0.30643400085200057,
+        &quot;running_var_abs_sum&quot;: 7.554421266122602,
+        &quot;tracked_batch_increment&quot;: 1
+      },
+      &quot;python_version</pre></td></tr>
+<tr><td>detection.json</td><td><pre>{
+  &quot;cases&quot;: [
+    {
+      &quot;buffer_close&quot;: true,
+      &quot;buffer_max_abs_diff&quot;: 0.0,
+      &quot;buffer_mismatched&quot;: [],
+      &quot;case_id&quot;: &quot;s2_rng_divergence_00&quot;,
+      &quot;config&quot;: {
+        &quot;compile_backend&quot;: null,
+        &quot;effective_region_mask&quot;: [
+          true
+        ],
+        &quot;preserve_rng_state&quot;: false,
+        &quot;region_mask&quot;: null,
+        &quot;use_reentrant&quot;: false
+      },
+      &quot;detected&quot;: true,
+      &quot;error&quot;: null,
+      &quot;gradient_max_abs_diff&quot;: 2.1836522304523354,
+      &quot;input_values_max_abs_diff&quot;: 0.0,
+      &quot;mechanism&quot;: &quot;rng_divergence&quot;,
+      &quot;metadata_equal&quot;: true,
+      &quot;metadata_only_violation&quot;: false,
+      &quot;module_state_diff&quot;: {},
+      &quot;module_state_equal&quot;: true,
+      &quot;output_max_abs_diff&quot;: 0.0,
+      &quot;rng_state_equal&quot;: false,
+      &quot;safe&quot;: false,
+      &quot;seed&quot;: 10007,
+      &quot;shape_equal&quot;: true,
+      &quot;violation_channels&quot;: [
+        &quot;gradient&quot;,
+        &quot;rng_state&quot;
+      ],
+      &quot;violation_score&quot;: 5.183652230452335
+    },
+    {
+      &quot;buffer_close&quot;: true,
+      &quot;buffer_max_abs_diff&quot;: 0.0,
+      &quot;buffer_mismatched&quot;: [],
+      &quot;case_id&quot;: &quot;s2_rng_divergence_01&quot;,
+      &quot;config&quot;: {
+        &quot;compile_backend&quot;: null,
+        &quot;effective_region_mask&quot;: [
+          true
+        ],
+        &quot;preserve_rng_state&quot;: false,
+        &quot;region_mask&quot;: null,
+        &quot;use_reentrant&quot;: true
+      },
+      &quot;detected&quot;: true,
+      &quot;error&quot;: null,
+      &quot;gradient_max_abs_diff&quot;: 3.921810981391465,
+      &quot;input_values_max_abs_diff&quot;: 0.0,
+      &quot;mechanism&quot;: &quot;rng_divergence&quot;,
+      &quot;metadata_equal&quot;: true,
+      &quot;metadata_only_violation&quot;: false,
+      &quot;module_state_diff&quot;: {},
+      &quot;module_state_equal</pre></td></tr>
+<tr><td>controls.json</td><td><pre>{
+  &quot;cases&quot;: [
+    {
+      &quot;buffer_close&quot;: true,
+      &quot;buffer_max_abs_diff&quot;: 0.0,
+      &quot;buffer_mismatched&quot;: [],
+      &quot;case_id&quot;: &quot;s3_elementwise_00&quot;,
+      &quot;config&quot;: {
+        &quot;compile_backend&quot;: null,
+        &quot;effective_region_mask&quot;: [
+          true
+        ],
+        &quot;preserve_rng_state&quot;: false,
+        &quot;region_mask&quot;: null,
+        &quot;use_reentrant&quot;: false
+      },
+      &quot;detected&quot;: false,
+      &quot;error&quot;: null,
+      &quot;false_positive&quot;: false,
+      &quot;family&quot;: &quot;elementwise&quot;,
+      &quot;gradient_max_abs_diff&quot;: 0.0,
+      &quot;input_values_max_abs_diff&quot;: 0.0,
+      &quot;metadata_equal&quot;: true,
+      &quot;metadata_only_violation&quot;: false,
+      &quot;module_state_diff&quot;: {},
+      &quot;module_state_equal&quot;: true,
+      &quot;output_max_abs_diff&quot;: 0.0,
+      &quot;rng_state_equal&quot;: true,
+      &quot;safe&quot;: true,
+      &quot;seed&quot;: 2003,
+      &quot;shape_equal&quot;: true,
+      &quot;violation_channels&quot;: [],
+      &quot;violation_score&quot;: 0.0
+    },
+    {
+      &quot;buffer_close&quot;: true,
+      &quot;buffer_max_abs_diff&quot;: 0.0,
+      &quot;buffer_mismatched&quot;: [],
+      &quot;case_id&quot;: &quot;s3_elementwise_01&quot;,
+      &quot;config&quot;: {
+        &quot;compile_backend&quot;: null,
+        &quot;effective_region_mask&quot;: [
+          true
+        ],
+        &quot;preserve_rng_state&quot;: true,
+        &quot;region_mask&quot;: null,
+        &quot;use_reentrant&quot;: false
+      },
+      &quot;detected&quot;: false,
+      &quot;error&quot;: null,
+      &quot;false_positive&quot;: false,
+      &quot;family&quot;: &quot;elementwise&quot;,
+      &quot;gradient_max_abs_diff&quot;: 0.0,
+      &quot;input_values_max_abs_diff&quot;: 0.0,
+      &quot;metadata_equal&quot;: true,
+      &quot;metadata_only_violation&quot;: false,
+      &quot;module_state_diff&quot;: {},
+      &quot;module_state_equal&quot;: true,
+      &quot;output_max_abs_diff&quot;: 0.0,
+    </pre></td></tr>
+<tr><td>localization.json</td><td><pre>{
+  &quot;cases&quot;: [
+    {
+      &quot;baseline_channels&quot;: [
+        &quot;gradient&quot;,
+        &quot;rng_state&quot;
+      ],
+      &quot;baseline_failed_seeds&quot;: [
+        40011,
+        40012
+      ],
+      &quot;baseline_safe&quot;: false,
+      &quot;case_id&quot;: &quot;s4_graph_rng_divergence_00&quot;,
+      &quot;localized_region&quot;: 1,
+      &quot;mechanism&quot;: &quot;rng_divergence&quot;,
+      &quot;n_regions&quot;: 3,
+      &quot;planted_region&quot;: 1,
+      &quot;region_scores&quot;: [
+        {
+          &quot;leave_one_out_safe_seeds&quot;: [
+            40011,
+            40012
+          ],
+          &quot;max_violation_score&quot;: 7.074867273922909,
+          &quot;name&quot;: &quot;region_1&quot;,
+          &quot;region&quot;: 1,
+          &quot;score&quot;: 227.0748672739229,
+          &quot;solo_channels&quot;: [
+            &quot;gradient&quot;,
+            &quot;rng_state&quot;
+          ],
+          &quot;solo_failed_seeds&quot;: [
+            40011,
+            40012
+          ]
+        },
+        {
+          &quot;leave_one_out_safe_seeds&quot;: [],
+          &quot;max_violation_score&quot;: 0.0,
+          &quot;name&quot;: &quot;region_0&quot;,
+          &quot;region&quot;: 0,
+          &quot;score&quot;: 0.0,
+          &quot;solo_channels&quot;: [],
+          &quot;solo_failed_seeds&quot;: []
+        },
+        {
+          &quot;leave_one_out_safe_seeds&quot;: [],
+          &quot;max_violation_score&quot;: 0.0,
+          &quot;name&quot;: &quot;region_2&quot;,
+          &quot;region&quot;: 2,
+          &quot;score&quot;: 0.0,
+          &quot;solo_channels&quot;: [],
+          &quot;solo_failed_seeds&quot;: []
+        }
+      ],
+      &quot;seed&quot;: 40011,
+      &quot;top1_correct&quot;: true
+    },
+    {
+      &quot;baseline_channels&quot;: [
+        &quot;gradient&quot;,
+        &quot;rng_state&quot;
+      ],
+      &quot;baseline_failed_seeds&quot;: [
+        40034,
+        40035
+      ],
+      &quot;baseline_safe&quot;: false,
+      &quot;case_id&quot;: &quot;s4_graph_rng_divergence_01&quot;,
+      </pre></td></tr>
+<tr><td>repairs.json</td><td><pre>{
+  &quot;cases&quot;: [
+    {
+      &quot;candidates_tested&quot;: 1,
+      &quot;case_id&quot;: &quot;s5_rng_preserve_00&quot;,
+      &quot;expected_strategy&quot;: &quot;preserve_rng_state&quot;,
+      &quot;failing_config&quot;: {
+        &quot;compile_backend&quot;: null,
+        &quot;effective_region_mask&quot;: [
+          true
+        ],
+        &quot;preserve_rng_state&quot;: false,
+        &quot;region_mask&quot;: null,
+        &quot;use_reentrant&quot;: false
+      },
+      &quot;failure_channels&quot;: [
+        &quot;gradient&quot;,
+        &quot;rng_state&quot;
+      ],
+      &quot;failure_detected&quot;: true,
+      &quot;independent_forward_gradient_buffer_parity&quot;: true,
+      &quot;independent_verification_passed&quot;: true,
+      &quot;independent_verification_seeds&quot;: [
+        60000,
+        60017,
+        60034,
+        60051,
+        60068
+      ],
+      &quot;invalid&quot;: false,
+      &quot;mechanism&quot;: &quot;rng_divergence&quot;,
+      &quot;recommended&quot;: {
+        &quot;compile_backend&quot;: null,
+        &quot;effective_region_mask&quot;: [
+          true
+        ],
+        &quot;preserve_rng_state&quot;: true,
+        &quot;region_mask&quot;: null,
+        &quot;use_reentrant&quot;: false
+      },
+      &quot;recommended_strategy&quot;: &quot;preserve_rng_state&quot;,
+      &quot;rejected_candidates&quot;: [],
+      &quot;seed&quot;: 601,
+      &quot;tool_verification_passed&quot;: true,
+      &quot;tool_verification_seeds&quot;: [
+        20000,
+        20013,
+        20026,
+        20039,
+        20052
+      ],
+      &quot;tool_verified&quot;: true,
+      &quot;verified&quot;: true
+    },
+    {
+      &quot;candidates_tested&quot;: 1,
+      &quot;case_id&quot;: &quot;s5_rng_preserve_01&quot;,
+      &quot;expected_strategy&quot;: &quot;preserve_rng_state&quot;,
+      &quot;failing_config&quot;: {
+        &quot;compile_backend&quot;: null,
+        &quot;effective_region_mask&quot;: [
+          true
+        ],
+        &quot;preserve_rng_state&quot;: false,
+        &quot;re</pre></td></tr></tbody>
+</table>
+</body>
+</html>

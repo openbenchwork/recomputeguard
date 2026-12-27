@@ -1,0 +1,103 @@
+{
+  "criteria_source": "GATE.md S1",
+  "issue_199251": {
+    "dropout_p": 0.3,
+    "issue": "pytorch/pytorch#199251",
+    "min_compile_eager_mismatch": 0.41790771484375,
+    "per_seed": {
+      "0": {
+        "aot_eager": 0.0,
+        "compile_eager": 0.41802978515625,
+        "eager": 0.0
+      },
+      "1": {
+        "aot_eager": 0.0,
+        "compile_eager": 0.42950439453125,
+        "eager": 0.0
+      },
+      "2": {
+        "aot_eager": 0.0,
+        "compile_eager": 0.41790771484375,
+        "eager": 0.0
+      }
+    },
+    "python_version": "3.12.13",
+    "reference_max_mismatch": 0.0,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "shape": [
+      64,
+      256
+    ],
+    "torch_version": "2.14.0+cpu"
+  },
+  "issue_96136": {
+    "expected_checkpointed_increment": 2,
+    "expected_ordinary_increment": 1,
+    "primary": {
+      "checkpointed_non_reentrant": {
+        "input_grad_abs_sum": 7.334781067786307e-15,
+        "running_mean_abs_sum": 0.5822246016188012,
+        "running_var_abs_sum": 7.153400405632943,
+        "tracked_batch_increment": 2
+      },
+      "checkpointed_reentrant": {
+        "input_grad_abs_sum": 7.334781067786307e-15,
+        "running_mean_abs_sum": 0.5822246016188012,
+        "running_var_abs_sum": 7.153400405632943,
+        "tracked_batch_increment": 2
+      },
+      "issue": "pytorch/pytorch#96136",
+      "ordinary": {
+        "input_grad_abs_sum": 7.334781067786307e-15,
+        "running_mean_abs_sum": 0.30643400085200057,
+        "running_var_abs_sum": 7.554421266122602,
+        "tracked_batch_increment": 1
+      },
+      "python_version": "3.12.13",
+      "seed": 0,
+      "torch_version": "2.14.0+cpu",
+      "tracked_batch_checkpointed_non_reentrant": 2,
+      "tracked_batch_checkpointed_reentrant": 2,
+      "tracked_batch_ordinary": 1
+    },
+    "secondary": {
+      "checkpointed_non_reentrant": {
+        "input_grad_abs_sum": 7.334781067786307e-15,
+        "running_mean_abs_sum": 0.5822246016188012,
+        "running_var_abs_sum": 7.153400405632943,
+        "tracked_batch_increment": 2
+      },
+      "checkpointed_reentrant": {
+        "input_grad_abs_sum": 7.334781067786307e-15,
+        "running_mean_abs_sum": 0.5822246016188012,
+        "running_var_abs_sum": 7.153400405632943,
+        "tracked_batch_increment": 2
+      },
+      "issue": "pytorch/pytorch#96136",
+      "ordinary": {
+        "input_grad_abs_sum": 7.334781067786307e-15,
+        "running_mean_abs_sum": 0.30643400085200057,
+        "running_var_abs_sum": 7.554421266122602,
+        "tracked_batch_increment": 1
+      },
+      "python_version": "3.12.13",
+      "seed": 0,
+      "torch_version": "2.3.1+cpu",
+      "tracked_batch_checkpointed_non_reentrant": 2,
+      "tracked_batch_checkpointed_reentrant": 2,
+      "tracked_batch_ordinary": 1
+    }
+  },
+  "pins": {
+    "primary_torch": "2.14.0+cpu",
+    "secondary_96136_torch": "2.3.1+cpu"
+  },
+  "thresholds": {
+    "compile_eager_min_mask_mismatch": 0.35,
+    "reference_max_mask_mismatch": 0.0001
+  }
+}

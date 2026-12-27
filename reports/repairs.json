@@ -1,0 +1,3441 @@
+{
+  "cases": [
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_00",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60000,
+        60017,
+        60034,
+        60051,
+        60068
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 601,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20000,
+        20013,
+        20026,
+        20039,
+        20052
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_01",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60089,
+        60106,
+        60123,
+        60140,
+        60157
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 604,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20097,
+        20110,
+        20123,
+        20136,
+        20149
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_02",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60178,
+        60195,
+        60212,
+        60229,
+        60246
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 607,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20194,
+        20207,
+        20220,
+        20233,
+        20246
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_03",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60267,
+        60284,
+        60301,
+        60318,
+        60335
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 610,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20291,
+        20304,
+        20317,
+        20330,
+        20343
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_04",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60356,
+        60373,
+        60390,
+        60407,
+        60424
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 613,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20388,
+        20401,
+        20414,
+        20427,
+        20440
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_05",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60445,
+        60462,
+        60479,
+        60496,
+        60513
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 616,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20485,
+        20498,
+        20511,
+        20524,
+        20537
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_06",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60534,
+        60551,
+        60568,
+        60585,
+        60602
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 619,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20582,
+        20595,
+        20608,
+        20621,
+        20634
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_07",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60623,
+        60640,
+        60657,
+        60674,
+        60691
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 622,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20679,
+        20692,
+        20705,
+        20718,
+        20731
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_08",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60712,
+        60729,
+        60746,
+        60763,
+        60780
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 625,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20776,
+        20789,
+        20802,
+        20815,
+        20828
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_rng_preserve_09",
+      "expected_strategy": "preserve_rng_state",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        60801,
+        60818,
+        60835,
+        60852,
+        60869
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "recommended_strategy": "preserve_rng_state",
+      "rejected_candidates": [],
+      "seed": 628,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        20873,
+        20886,
+        20899,
+        20912,
+        20925
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_buffer_exclude_00",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61000,
+        61017,
+        61034,
+        61051,
+        61068
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            701
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 701,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21000,
+        21013,
+        21026,
+        21039,
+        21052
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 3,
+      "case_id": "s5_buffer_exclude_01",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61089,
+        61106,
+        61123,
+        61140,
+        61157
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            704
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            704
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 704,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21097,
+        21110,
+        21123,
+        21136,
+        21149
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_buffer_exclude_02",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61178,
+        61195,
+        61212,
+        61229,
+        61246
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            707
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 707,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21194,
+        21207,
+        21220,
+        21233,
+        21246
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_buffer_exclude_03",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61267,
+        61284,
+        61301,
+        61318,
+        61335
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            710
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        }
+      ],
+      "seed": 710,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21291,
+        21304,
+        21317,
+        21330,
+        21343
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_buffer_exclude_04",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61356,
+        61373,
+        61390,
+        61407,
+        61424
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            713
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 713,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21388,
+        21401,
+        21414,
+        21427,
+        21440
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 4,
+      "case_id": "s5_buffer_exclude_05",
+      "expected_strategy": "exclude_region_2",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61445,
+        61462,
+        61479,
+        61496,
+        61513
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          false
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true,
+          false
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_2",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            716
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            716
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              false,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              true,
+              false,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            716
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_1"
+        }
+      ],
+      "seed": 716,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21485,
+        21498,
+        21511,
+        21524,
+        21537
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_buffer_exclude_06",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61534,
+        61551,
+        61568,
+        61585,
+        61602
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            719
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 719,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21582,
+        21595,
+        21608,
+        21621,
+        21634
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 3,
+      "case_id": "s5_buffer_exclude_07",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61623,
+        61640,
+        61657,
+        61674,
+        61691
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            722
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            722
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 722,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21679,
+        21692,
+        21705,
+        21718,
+        21731
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_buffer_exclude_08",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61712,
+        61729,
+        61746,
+        61763,
+        61780
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            725
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 725,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21776,
+        21789,
+        21802,
+        21815,
+        21828
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_buffer_exclude_09",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "buffer"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        61801,
+        61818,
+        61835,
+        61852,
+        61869
+      ],
+      "invalid": false,
+      "mechanism": "repeated_buffer_updates",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "buffer"
+          ],
+          "failed_seeds": [
+            728
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        }
+      ],
+      "seed": 728,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        21873,
+        21886,
+        21899,
+        21912,
+        21925
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 5,
+      "case_id": "s5_counter_exclude_00",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "module_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        62000,
+        62017,
+        62034,
+        62051,
+        62068
+      ],
+      "invalid": false,
+      "mechanism": "mutable_counters",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            801
+          ],
+          "stage": "failure_seed",
+          "strategy": "preserve_rng_state"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": false,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient",
+            "module_state"
+          ],
+          "failed_seeds": [
+            801
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient",
+            "module_state"
+          ],
+          "failed_seeds": [
+            801
+          ],
+          "stage": "failure_seed",
+          "strategy": "preserve_rng_state_and_toggle_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true
+            ],
+            "preserve_rng_state": false,
+            "region_mask": [
+              false,
+              true
+            ],
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            801
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 801,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        22000,
+        22013,
+        22026,
+        22039,
+        22052
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 4,
+      "case_id": "s5_counter_exclude_01",
+      "expected_strategy": "exclude_region_2",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "module_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        62089,
+        62106,
+        62123,
+        62140,
+        62157
+      ],
+      "invalid": false,
+      "mechanism": "mutable_counters",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          false
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true,
+          false
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_2",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            804
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            804
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              false,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              true,
+              false,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            804
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_1"
+        }
+      ],
+      "seed": 804,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        22097,
+        22110,
+        22123,
+        22136,
+        22149
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 5,
+      "case_id": "s5_counter_exclude_02",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "module_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        62178,
+        62195,
+        62212,
+        62229,
+        62246
+      ],
+      "invalid": false,
+      "mechanism": "mutable_counters",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            807
+          ],
+          "stage": "failure_seed",
+          "strategy": "preserve_rng_state"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": false,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient",
+            "module_state"
+          ],
+          "failed_seeds": [
+            807
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient",
+            "module_state"
+          ],
+          "failed_seeds": [
+            807
+          ],
+          "stage": "failure_seed",
+          "strategy": "preserve_rng_state_and_toggle_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true
+            ],
+            "preserve_rng_state": false,
+            "region_mask": [
+              false,
+              true
+            ],
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            807
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 807,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        22194,
+        22207,
+        22220,
+        22233,
+        22246
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 3,
+      "case_id": "s5_counter_exclude_03",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "module_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        62267,
+        62284,
+        62301,
+        62318,
+        62335
+      ],
+      "invalid": false,
+      "mechanism": "mutable_counters",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            810
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            810
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 810,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        22291,
+        22304,
+        22317,
+        22330,
+        22343
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 5,
+      "case_id": "s5_counter_exclude_04",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "module_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        62356,
+        62373,
+        62390,
+        62407,
+        62424
+      ],
+      "invalid": false,
+      "mechanism": "mutable_counters",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            813
+          ],
+          "stage": "failure_seed",
+          "strategy": "preserve_rng_state"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": false,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient",
+            "module_state"
+          ],
+          "failed_seeds": [
+            813
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient",
+            "module_state"
+          ],
+          "failed_seeds": [
+            813
+          ],
+          "stage": "failure_seed",
+          "strategy": "preserve_rng_state_and_toggle_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true
+            ],
+            "preserve_rng_state": false,
+            "region_mask": [
+              false,
+              true
+            ],
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            813
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 813,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        22388,
+        22401,
+        22414,
+        22427,
+        22440
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_counter_exclude_05",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "module_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        62445,
+        62462,
+        62479,
+        62496,
+        62513
+      ],
+      "invalid": false,
+      "mechanism": "mutable_counters",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            816
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        }
+      ],
+      "seed": 816,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        22485,
+        22498,
+        22511,
+        22524,
+        22537
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 5,
+      "case_id": "s5_counter_exclude_06",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "module_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        62534,
+        62551,
+        62568,
+        62585,
+        62602
+      ],
+      "invalid": false,
+      "mechanism": "mutable_counters",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false
+        ],
+        "preserve_rng_state": false,
+        "region_mask": [
+          true,
+          false
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            819
+          ],
+          "stage": "failure_seed",
+          "strategy": "preserve_rng_state"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": false,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient",
+            "module_state"
+          ],
+          "failed_seeds": [
+            819
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient",
+            "module_state"
+          ],
+          "failed_seeds": [
+            819
+          ],
+          "stage": "failure_seed",
+          "strategy": "preserve_rng_state_and_toggle_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true
+            ],
+            "preserve_rng_state": false,
+            "region_mask": [
+              false,
+              true
+            ],
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            819
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 819,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        22582,
+        22595,
+        22608,
+        22621,
+        22634
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 4,
+      "case_id": "s5_counter_exclude_07",
+      "expected_strategy": "exclude_region_2",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "module_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        62623,
+        62640,
+        62657,
+        62674,
+        62691
+      ],
+      "invalid": false,
+      "mechanism": "mutable_counters",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          false
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true,
+          false
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_2",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            822
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            822
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              false,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              true,
+              false,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "module_state"
+          ],
+          "failed_seeds": [
+            822
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_1"
+        }
+      ],
+      "seed": 822,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        22679,
+        22692,
+        22705,
+        22718,
+        22731
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_drift_exclude_00",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        63000,
+        63017,
+        63034,
+        63051,
+        63068
+      ],
+      "invalid": false,
+      "mechanism": "value_changing_recomputation",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            901
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 901,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        23000,
+        23013,
+        23026,
+        23039,
+        23052
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 3,
+      "case_id": "s5_drift_exclude_01",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        63089,
+        63106,
+        63123,
+        63140,
+        63157
+      ],
+      "invalid": false,
+      "mechanism": "value_changing_recomputation",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            904
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            904
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 904,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        23097,
+        23110,
+        23123,
+        23136,
+        23149
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_drift_exclude_02",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        63178,
+        63195,
+        63212,
+        63229,
+        63246
+      ],
+      "invalid": false,
+      "mechanism": "value_changing_recomputation",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            907
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 907,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        23194,
+        23207,
+        23220,
+        23233,
+        23246
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_drift_exclude_03",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        63267,
+        63284,
+        63301,
+        63318,
+        63335
+      ],
+      "invalid": false,
+      "mechanism": "value_changing_recomputation",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            910
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        }
+      ],
+      "seed": 910,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        23291,
+        23304,
+        23317,
+        23330,
+        23343
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_drift_exclude_04",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        63356,
+        63373,
+        63390,
+        63407,
+        63424
+      ],
+      "invalid": false,
+      "mechanism": "value_changing_recomputation",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            913
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 913,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        23388,
+        23401,
+        23414,
+        23427,
+        23440
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 4,
+      "case_id": "s5_drift_exclude_05",
+      "expected_strategy": "exclude_region_2",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        63445,
+        63462,
+        63479,
+        63496,
+        63513
+      ],
+      "invalid": false,
+      "mechanism": "value_changing_recomputation",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          false
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          true,
+          false
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_2",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            916
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            916
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              false,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              true,
+              false,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            916
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_1"
+        }
+      ],
+      "seed": 916,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        23485,
+        23498,
+        23511,
+        23524,
+        23537
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 2,
+      "case_id": "s5_drift_exclude_06",
+      "expected_strategy": "exclude_region_0",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        63534,
+        63551,
+        63568,
+        63585,
+        63602
+      ],
+      "invalid": false,
+      "mechanism": "value_changing_recomputation",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          false,
+          true
+        ],
+        "use_reentrant": false
+      },
+      "recommended_strategy": "exclude_region_0",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            919
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_reentrant"
+        }
+      ],
+      "seed": 919,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        23582,
+        23595,
+        23608,
+        23621,
+        23634
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 3,
+      "case_id": "s5_drift_exclude_07",
+      "expected_strategy": "exclude_region_1",
+      "failing_config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          true,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "failure_channels": [
+        "gradient"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        63623,
+        63640,
+        63657,
+        63674,
+        63691
+      ],
+      "invalid": false,
+      "mechanism": "value_changing_recomputation",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true,
+          false,
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": [
+          true,
+          false,
+          true
+        ],
+        "use_reentrant": true
+      },
+      "recommended_strategy": "exclude_region_1",
+      "rejected_candidates": [
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              true,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": null,
+            "use_reentrant": false
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            922
+          ],
+          "stage": "failure_seed",
+          "strategy": "switch_to_non_reentrant"
+        },
+        {
+          "alternative": {
+            "compile_backend": null,
+            "effective_region_mask": [
+              false,
+              true,
+              true
+            ],
+            "preserve_rng_state": true,
+            "region_mask": [
+              false,
+              true,
+              true
+            ],
+            "use_reentrant": true
+          },
+          "failed_channels": [
+            "gradient"
+          ],
+          "failed_seeds": [
+            922
+          ],
+          "stage": "failure_seed",
+          "strategy": "exclude_region_0"
+        }
+      ],
+      "seed": 922,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        23679,
+        23692,
+        23705,
+        23718,
+        23731
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_compile_eager_rng_00",
+      "expected_strategy": "compile_to_eager",
+      "failing_config": {
+        "compile_backend": "eager",
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        64000,
+        64017,
+        64034,
+        64051,
+        64068
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "compile_to_eager",
+      "rejected_candidates": [],
+      "seed": 1001,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        24000,
+        24013,
+        24026,
+        24039,
+        24052
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_compile_eager_rng_01",
+      "expected_strategy": "compile_to_eager",
+      "failing_config": {
+        "compile_backend": "eager",
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        64089,
+        64106,
+        64123,
+        64140,
+        64157
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "compile_to_eager",
+      "rejected_candidates": [],
+      "seed": 1004,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        24097,
+        24110,
+        24123,
+        24136,
+        24149
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_compile_eager_rng_02",
+      "expected_strategy": "compile_to_eager",
+      "failing_config": {
+        "compile_backend": "eager",
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        64178,
+        64195,
+        64212,
+        64229,
+        64246
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "compile_to_eager",
+      "rejected_candidates": [],
+      "seed": 1007,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        24194,
+        24207,
+        24220,
+        24233,
+        24246
+      ],
+      "tool_verified": true,
+      "verified": true
+    },
+    {
+      "candidates_tested": 1,
+      "case_id": "s5_compile_eager_rng_03",
+      "expected_strategy": "compile_to_eager",
+      "failing_config": {
+        "compile_backend": "eager",
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "failure_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "failure_detected": true,
+      "independent_forward_gradient_buffer_parity": true,
+      "independent_verification_passed": true,
+      "independent_verification_seeds": [
+        64267,
+        64284,
+        64301,
+        64318,
+        64335
+      ],
+      "invalid": false,
+      "mechanism": "rng_divergence",
+      "recommended": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "recommended_strategy": "compile_to_eager",
+      "rejected_candidates": [],
+      "seed": 1010,
+      "tool_verification_passed": true,
+      "tool_verification_seeds": [
+        24291,
+        24304,
+        24317,
+        24330,
+        24343
+      ],
+      "tool_verified": true,
+      "verified": true
+    }
+  ],
+  "criteria_source": "GATE.md S5",
+  "reference_probe": {
+    "candidate_case_id": "reference_probe_dropout_disabled",
+    "case_id": "dropout",
+    "description": "candidate that disables dropout (p=0.0) instead of preserving the reference",
+    "failed_channels": [
+      "output",
+      "gradient",
+      "rng_state",
+      "module_state"
+    ],
+    "failed_seeds": [
+      7001,
+      7002,
+      7003,
+      7004,
+      7005
+    ],
+    "forward_gradient_buffer_parity": false,
+    "passed": false,
+    "rejected": true,
+    "seeds": [
+      7001,
+      7002,
+      7003,
+      7004,
+      7005
+    ]
+  },
+  "repairs": {
+    "fresh_seed_verification": {
+      "recommended_failed": 0,
+      "recommended_forward_gradient_buffer_parity": true,
+      "seeds_per_recommendation": 5
+    },
+    "invalid": 0,
+    "per_mechanism": {
+      "mutable_counters": {
+        "total": 8,
+        "verified": 8
+      },
+      "repeated_buffer_updates": {
+        "total": 10,
+        "verified": 10
+      },
+      "rng_divergence": {
+        "total": 14,
+        "verified": 14
+      },
+      "value_changing_recomputation": {
+        "total": 8,
+        "verified": 8
+      }
+    },
+    "recommended": 40,
+    "strategy_counts": {
+      "compile_to_eager": 4,
+      "exclude_region_0": 13,
+      "exclude_region_1": 9,
+      "exclude_region_2": 4,
+      "preserve_rng_state": 10
+    },
+    "total": 40,
+    "verified": 40
+  },
+  "tolerance": {
+    "atol": 1e-09,
+    "rtol": 1e-07
+  },
+  "total": 40
+}

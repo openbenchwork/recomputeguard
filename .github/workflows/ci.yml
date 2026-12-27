@@ -1,0 +1,84 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  unit-offline:
+    name: Unit tests and packaging (offline after setup)
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+
+      - name: Install locked environment (CPU torch 2.14.0+cpu)
+        run: uv sync --frozen
+
+      - name: Lint
+        run: uv run ruff check .
+
+      - name: Build sdist and wheel
+        run: uv build --out-dir .runtime/dist
+
+      - name: Run unit and gate-freshness tests without network proxy access
+        env:
+          http_proxy: http://127.0.0.1:9
+          https_proxy: http://127.0.0.1:9
+          HTTP_PROXY: http://127.0.0.1:9
+          HTTPS_PROXY: http://127.0.0.1:9
+          NO_PROXY: ""
+        run: .venv/bin/python -m pytest -q -m "not live and not upstream"
+
+  live-gate:
+    name: Live PyTorch reproductions, gate and full test suite
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up uv
+        uses: astral-sh/setup-uv@v6
+        with:
+          version: "0.11.32"
+          enable-cache: true
+
+      - name: Create pinned CPU environments
+        run: bash scripts/setup_env.sh
+
+      - name: Full test suite (primary torch 2.14.0+cpu)
+        run: .runtime/venv/bin/pytest -q
+
+      - name: Second pinned environment reproduction (#96136 on torch 2.3.1+cpu)
+        run: .runtime/venv-96136/bin/pytest -q tests/upstream/test_96136.py
+
+      - name: Regenerate all acceptance evidence and run gate check
+        env:
+          RECOMPUTEGUARD_REPORTS_DIR: .runtime/ci-reports
+        run: |
+          .runtime/venv/bin/python experiments/run_acceptance.py
+          .runtime/venv/bin/python experiments/check_gate.py
+
+      - name: Assert freshly generated gate passed
+        run: |
+          .runtime/venv/bin/python - <<'PY'
+          import json
+          from pathlib import Path
+          gate = json.loads(Path(".runtime/ci-reports/gate.json").read_text())
+          assert gate["gate_passed"] is True, gate
+          assert gate["all_success_passed"] is True
+          assert gate["kill_triggered"] is False
+          print("fresh CI gate passed:", [c["id"] for c in gate["criteria"]])
+          PY

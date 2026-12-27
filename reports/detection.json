@@ -1,0 +1,4277 @@
+{
+  "cases": [
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 2.1836522304523354,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10007,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 5.183652230452335
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.921810981391465,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10020,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.921810981391465
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.640093609916313,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10033,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.640093609916313
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 5.602172737305151,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10046,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 8.60217273730515
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 5.95532399227856,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10059,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 8.95532399227856
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 9.503543512567715,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10072,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 12.503543512567715
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.3574189022031753,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10085,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.357418902203175
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.538608761997444,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10098,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.538608761997444
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.1245685404980397,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10111,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.124568540498039
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.805116597946342,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10124,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.805116597946342
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_10",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.124419837784392,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10137,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.124419837784392
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_11",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 7.2978132993558535,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10150,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 10.297813299355854
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_12",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.435081469108199,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10163,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.435081469108199
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_13",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 5.901436496318703,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10176,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 8.901436496318702
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_14",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 2.6678375377374137,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10189,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 5.667837537737414
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_15",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.955862283101958,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10202,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.955862283101958
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_16",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.018050935494557,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10215,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.018050935494557
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_17",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 5.522361994880671,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10228,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 8.522361994880672
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_18",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.703591452708954,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10241,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.703591452708954
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_19",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.00605952441407,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10254,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.00605952441407
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_20",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.838811139012174,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10267,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.838811139012174
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_21",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.752227530204362,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10280,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.752227530204362
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_22",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.7187585236694707,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10293,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.718758523669471
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_23",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.648943870143803,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10306,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.648943870143803
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_24",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 2.8733627261943147,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10319,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 5.873362726194315
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_25",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.894905208555155,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10332,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.894905208555155
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_26",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 4.078492789507894,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10345,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 7.078492789507894
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_27",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 5.664621589058068,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10358,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 8.664621589058068
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_28",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 3.590985494893308,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10371,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 6.590985494893308
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_rng_divergence_29",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 6.2490086481412925,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "rng_divergence",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": false,
+      "safe": false,
+      "seed": 10384,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient",
+        "rng_state"
+      ],
+      "violation_score": 9.249008648141292
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20007,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20020,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20033,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20046,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20059,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20072,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20085,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20098,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20111,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20124,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_10",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20137,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_11",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20150,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_12",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20163,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_13",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20176,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.bn.num_batches_tracked",
+        "0.bn.running_mean",
+        "0.bn.running_var"
+      ],
+      "case_id": "s2_repeated_buffer_updates_14",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20189,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_15",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20202,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_16",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20215,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_17",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20228,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_18",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20241,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_19",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20254,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_20",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20267,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_21",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20280,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_22",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20293,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_23",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20306,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_24",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20319,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_25",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20332,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_26",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20345,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_27",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20358,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_28",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20371,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": false,
+      "buffer_max_abs_diff": 1.0,
+      "buffer_mismatched": [
+        "0.running",
+        "0.samples"
+      ],
+      "case_id": "s2_repeated_buffer_updates_29",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "repeated_buffer_updates",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 20384,
+      "shape_equal": true,
+      "violation_channels": [
+        "buffer"
+      ],
+      "violation_score": 3.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30007,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.025, 0.025]",
+          "ordinary": "[0.025]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30020,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30033,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30046,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.04, 0.04]",
+          "ordinary": "[0.04]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30059,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30072,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30085,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.03, 0.03]",
+          "ordinary": "[0.03]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30098,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30111,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30124,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_10",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.02, 0.02]",
+          "ordinary": "[0.02]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30137,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_11",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30150,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_12",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30163,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_13",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.035, 0.035]",
+          "ordinary": "[0.035]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30176,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_14",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30189,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_15",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30202,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_16",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.025, 0.025]",
+          "ordinary": "[0.025]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30215,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_17",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30228,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_18",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30241,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_19",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.04, 0.04]",
+          "ordinary": "[0.04]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30254,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_20",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30267,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_21",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30280,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_22",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.03, 0.03]",
+          "ordinary": "[0.03]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30293,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_23",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30306,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_24",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30319,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_25",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.02, 0.02]",
+          "ordinary": "[0.02]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30332,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_26",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30345,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_27",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.calls": {
+          "checkpointed": "2",
+          "ordinary": "1"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30358,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_28",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.events": {
+          "checkpointed": "[0.035, 0.035]",
+          "ordinary": "[0.035]"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30371,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_mutable_counters_29",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.0,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "mutable_counters",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {
+        "0.counts": {
+          "checkpointed": "{'calls': 2}",
+          "ordinary": "{'calls': 1}"
+        }
+      },
+      "module_state_equal": false,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 30384,
+      "shape_equal": true,
+      "violation_channels": [
+        "module_state"
+      ],
+      "violation_score": 2.0
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_00",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.09711547699735767,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40007,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.0971154769973577
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_01",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.11433888854989771,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40020,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.1143388885498977
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_02",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.18089622991737198,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40033,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.180896229917372
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_03",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.184149823952386,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40046,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.184149823952386
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_04",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.3857042424928583,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40059,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.3857042424928583
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_05",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.2683467270704276,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40072,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.2683467270704276
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_06",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.33036090312303346,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40085,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.3303609031230335
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_07",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.22681991054821005,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40098,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.22681991054821
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_08",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.4116957892345452,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40111,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.4116957892345452
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_09",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.3160493515906211,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40124,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.316049351590621
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_10",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.11841606727080212,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40137,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.1184160672708021
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_11",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.12042978844303898,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40150,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.120429788443039
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_12",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.23877190603111886,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40163,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.2387719060311189
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_13",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.22985594934393383,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40176,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.2298559493439338
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_14",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.3217287541608207,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40189,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.3217287541608207
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_15",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.3156466033613037,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40202,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.3156466033613037
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_16",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.382882658587425,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40215,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.382882658587425
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_17",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.28645531681192615,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40228,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.2864553168119262
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_18",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.46183603974207577,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40241,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.4618360397420758
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_19",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.4261366587226796,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40254,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.4261366587226796
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_20",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.15305716800202207,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40267,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.153057168002022
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_21",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.1523046723920558,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40280,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.1523046723920558
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_22",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.3492276196441493,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40293,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.3492276196441493
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_23",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.400240153186985,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40306,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.400240153186985
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_24",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.3889922227512628,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40319,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.3889922227512628
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_25",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.16157947033864306,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40332,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.161579470338643
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_26",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.4326723395558436,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40345,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.4326723395558436
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_27",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.3406565556516208,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40358,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.3406565556516208
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_28",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": false,
+        "region_mask": null,
+        "use_reentrant": false
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.4105595635824524,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40371,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.4105595635824524
+    },
+    {
+      "buffer_close": true,
+      "buffer_max_abs_diff": 0.0,
+      "buffer_mismatched": [],
+      "case_id": "s2_value_changing_recomputation_29",
+      "config": {
+        "compile_backend": null,
+        "effective_region_mask": [
+          true
+        ],
+        "preserve_rng_state": true,
+        "region_mask": null,
+        "use_reentrant": true
+      },
+      "detected": true,
+      "error": null,
+      "gradient_max_abs_diff": 0.4621079952860958,
+      "input_values_max_abs_diff": 0.0,
+      "mechanism": "value_changing_recomputation",
+      "metadata_equal": true,
+      "metadata_only_violation": false,
+      "module_state_diff": {},
+      "module_state_equal": true,
+      "output_max_abs_diff": 0.0,
+      "rng_state_equal": true,
+      "safe": false,
+      "seed": 40384,
+      "shape_equal": true,
+      "violation_channels": [
+        "gradient"
+      ],
+      "violation_score": 1.4621079952860958
+    }
+  ],
+  "channel_counts": {
+    "buffer": 30,
+    "gradient": 60,
+    "module_state": 30,
+    "rng_state": 30
+  },
+  "criteria_source": "GATE.md S2",
+  "detected": 120,
+  "metadata_only_detected": 0,
+  "per_mechanism_detected": {
+    "mutable_counters": 30,
+    "repeated_buffer_updates": 30,
+    "rng_divergence": 30,
+    "value_changing_recomputation": 30
+  },
+  "per_mechanism_total": {
+    "mutable_counters": 30,
+    "repeated_buffer_updates": 30,
+    "rng_divergence": 30,
+    "value_changing_recomputation": 30
+  },
+  "shape_metadata_identical_detected": 120,
+  "tolerance": {
+    "atol": 1e-09,
+    "rtol": 1e-07
+  },
+  "total": 120,
+  "value_state_detected": 120
+}

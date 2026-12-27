@@ -1,0 +1,225 @@
+{
+  "all_success_passed": true,
+  "criteria": [
+    {
+      "description": "Reproduce PyTorch #96136 (tracked-batch increment 2 vs 1) and #199251 (>=35% mask mismatch for seeds 0/1/2, <=0.01% reference) on pinned affected CPU environments.",
+      "id": "S1",
+      "observed": {
+        "errors": [],
+        "issue_199251": {
+          "compile_eager_threshold": 0.35,
+          "max_reference_mismatch": 0.0,
+          "min_compile_eager_mismatch": 0.41790771484375,
+          "per_seed": {
+            "0": {
+              "aot_eager": 0.0,
+              "compile_eager": 0.41802978515625,
+              "eager": 0.0,
+              "passed": true
+            },
+            "1": {
+              "aot_eager": 0.0,
+              "compile_eager": 0.42950439453125,
+              "eager": 0.0,
+              "passed": true
+            },
+            "2": {
+              "aot_eager": 0.0,
+              "compile_eager": 0.41790771484375,
+              "eager": 0.0,
+              "passed": true
+            }
+          },
+          "reference_threshold": 0.0001,
+          "torch_version": "2.14.0+cpu"
+        },
+        "issue_96136": {
+          "primary": {
+            "expected_version": "2.14.0+cpu",
+            "reproduced": true,
+            "torch_version": "2.14.0+cpu",
+            "tracked_batch_checkpointed_non_reentrant": 2,
+            "tracked_batch_checkpointed_reentrant": 2,
+            "tracked_batch_ordinary": 1
+          },
+          "secondary": {
+            "expected_version": "2.3.1+cpu",
+            "reproduced": true,
+            "torch_version": "2.3.1+cpu",
+            "tracked_batch_checkpointed_non_reentrant": 2,
+            "tracked_batch_checkpointed_reentrant": 2,
+            "tracked_batch_ordinary": 1
+          }
+        },
+        "pins": {
+          "primary_torch": "2.14.0+cpu",
+          "secondary_96136_torch": "2.3.1+cpu"
+        }
+      },
+      "passed": true,
+      "threshold": "#96136 tracked-batch increment checkpointed==2 vs ordinary==1 on pinned affected CPU environments (torch 2.14.0+cpu and 2.3.1+cpu); #199251 >=35% mask mismatch for each seed 0/1/2 under compile(backend='eager') and <=0.01% reference mismatch for eager/aot_eager on torch 2.14.0+cpu"
+    },
+    {
+      "description": "120 seeded unsafe cases across four mechanisms (RNG divergence, repeated buffer updates, mutable counters, value-changing recomputation); detect >=114/120 and >=27/30 per mechanism.",
+      "id": "S2",
+      "observed": {
+        "counts_ok": true,
+        "detected": 120,
+        "per_mechanism_detected": {
+          "mutable_counters": 30,
+          "repeated_buffer_updates": 30,
+          "rng_divergence": 30,
+          "value_changing_recomputation": 30
+        },
+        "per_mechanism_total": {
+          "mutable_counters": 30,
+          "repeated_buffer_updates": 30,
+          "rng_divergence": 30,
+          "value_changing_recomputation": 30
+        },
+        "reported_detected": 120,
+        "reported_per_mechanism_detected": {
+          "mutable_counters": 30,
+          "repeated_buffer_updates": 30,
+          "rng_divergence": 30,
+          "value_changing_recomputation": 30
+        },
+        "total": 120,
+        "unknown_mechanisms": {}
+      },
+      "passed": true,
+      "threshold": "120 seeded unsafe cases across 4 mechanisms (30 each); detect >=114/120 and >=27/30 per mechanism"
+    },
+    {
+      "description": "80 independently specified safe cases with <=1 false positive (atol=1e-9, rtol=1e-7).",
+      "id": "S3",
+      "observed": {
+        "false_positives": 0,
+        "reported_false_positives": 0,
+        "tolerance": {
+          "atol": 1e-09,
+          "rtol": 1e-07
+        },
+        "tolerance_matches_preregistered": true,
+        "total": 80
+      },
+      "passed": true,
+      "threshold": "80 independently specified safe cases with <=1 false positive (deterministic float64 comparison, atol=1e-9, rtol=1e-7)"
+    },
+    {
+      "description": "40 synthetic execution graphs with one planted unsafe region; localization.top1_correct >=36.",
+      "id": "S4",
+      "observed": {
+        "baseline_unsafe": 40,
+        "reported_top1_correct": 40,
+        "top1_correct": 40,
+        "total": 40
+      },
+      "passed": true,
+      "threshold": "40 synthetic execution graphs with one planted unsafe region; localization.top1_correct >= 36"
+    },
+    {
+      "description": "40 cases with known safe alternative; repairs.verified >=36; every recommended alternative passes forward/gradient/buffer parity over 5 fresh seeds; repairs.invalid == 0.",
+      "id": "S5",
+      "observed": {
+        "fresh_seed_count_ok": true,
+        "invalid": 0,
+        "recommendations_passing_5_fresh_seeds": 40,
+        "recommended": 40,
+        "reported_invalid": 0,
+        "reported_verified": 40,
+        "total": 40,
+        "verified": 40
+      },
+      "passed": true,
+      "threshold": "40 cases with a known safe alternative; repairs.verified >= 36; every recommended alternative passes forward/gradient/buffer parity over 5 fresh seeds; repairs.invalid == 0"
+    }
+  ],
+  "criteria_source": "GATE.md (proposals/batch-09-selected.md recomputeguard gate)",
+  "gate_passed": true,
+  "kill_criteria": [
+    {
+      "description": "either published failure cannot reproduce",
+      "id": "K1",
+      "observed": {
+        "errors": [],
+        "issue_199251": {
+          "compile_eager_threshold": 0.35,
+          "max_reference_mismatch": 0.0,
+          "min_compile_eager_mismatch": 0.41790771484375,
+          "per_seed": {
+            "0": {
+              "aot_eager": 0.0,
+              "compile_eager": 0.41802978515625,
+              "eager": 0.0,
+              "passed": true
+            },
+            "1": {
+              "aot_eager": 0.0,
+              "compile_eager": 0.42950439453125,
+              "eager": 0.0,
+              "passed": true
+            },
+            "2": {
+              "aot_eager": 0.0,
+              "compile_eager": 0.41790771484375,
+              "eager": 0.0,
+              "passed": true
+            }
+          },
+          "reference_threshold": 0.0001,
+          "torch_version": "2.14.0+cpu"
+        },
+        "issue_96136": {
+          "primary": {
+            "expected_version": "2.14.0+cpu",
+            "reproduced": true,
+            "torch_version": "2.14.0+cpu",
+            "tracked_batch_checkpointed_non_reentrant": 2,
+            "tracked_batch_checkpointed_reentrant": 2,
+            "tracked_batch_ordinary": 1
+          },
+          "secondary": {
+            "expected_version": "2.3.1+cpu",
+            "reproduced": true,
+            "torch_version": "2.3.1+cpu",
+            "tracked_batch_checkpointed_non_reentrant": 2,
+            "tracked_batch_checkpointed_reentrant": 2,
+            "tracked_batch_ordinary": 1
+          }
+        },
+        "s1_passed": true
+      },
+      "triggered": false
+    },
+    {
+      "description": "tool only detects shape or metadata changes",
+      "id": "K2",
+      "observed": {
+        "detected": 120,
+        "metadata_only_detections": 0,
+        "shape_and_metadata_identical_detections": 120,
+        "value_or_state_channel_detections": 120
+      },
+      "triggered": false
+    },
+    {
+      "description": "any proposed repair silently changes the reference result",
+      "id": "K3",
+      "observed": {
+        "recommended_alternatives": 40,
+        "recommended_failing_reference_parity": 0,
+        "reference_probe_failed_channels": [
+          "output",
+          "gradient",
+          "rng_state",
+          "module_state"
+        ],
+        "reference_probe_passed": false,
+        "reference_probe_rejected": true
+      },
+      "triggered": false
+    }
+  ],
+  "kill_triggered": false
+}

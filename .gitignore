@@ -1,0 +1,19 @@
+# Runtime environments, caches and downloaded wheels
+.runtime/
+.venv/
+venv/
+
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+build/
+dist/
+*.whl
+
+# Local scratch
+.DS_Store
+*.tmp
